@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "coco": {
+    "cocoagent": {
       "type": "http",
       "url": "https://cocoagent.co/v1/mcp?host=claude",
       "oauth": {
