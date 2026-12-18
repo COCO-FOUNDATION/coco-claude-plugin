@@ -1,5 +1,5 @@
 {
-  "name": "coco",
+  "name": "cocoagent",
   "version": "0.5.0",
   "description": "Run your company's daily work from Claude. Coco finds customers, catches drops in sales and ads, watches competitors and answers customer email. You choose what needs your OK first.",
   "author": {
@@ -17,7 +17,7 @@
     "customer-email",
     "approvals"
   ],
-  "icon": "./assets/coco.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://cocoagent.co/connector",
   "supportUrl": "https://cocoagent.co/contact",
   "privacyPolicyUrl": "https://cocoagent.co/privacy",
