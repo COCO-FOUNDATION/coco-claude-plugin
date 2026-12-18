@@ -2,7 +2,7 @@
 
 Coco runs a company's daily work. From Claude you can ask Coco to find customers, catch drops in sales and ads, watch a competitor's page, answer customer email and run scheduled work. Anything that sends, publishes, spends or deletes waits for the owner's approval in Coco, unless the owner allowed it ahead of time.
 
-This plugin adds one remote MCP server, `https://cocoagent.co/v1/mcp?host=claude`. It runs no code on your computer.
+This plugin adds one remote MCP server, `https://cocoagent.co/v1/mcp`. It runs no code on your computer.
 
 ## What works without signing in
 
