@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "coco": {
+      "type": "http",
+      "url": "https://cocoagent.co/v1/mcp?host=claude",
+      "oauth": {
+        "clientId": "LWWxz2PdHfyYcsAM"
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "coco",
+  "version": "0.5.0",
+  "description": "Run your company's daily work from Claude. Coco finds customers, catches drops in sales and ads, watches competitors and answers customer email. You choose what needs your OK first.",
+  "author": {
+    "name": "Coco Agent Foundation",
+    "email": "lucabuch@cocoagent.co",
+    "url": "https://cocoagent.co"
+  },
+  "homepage": "https://cocoagent.co/connector",
+  "license": "MIT",
+  "keywords": [
+    "business",
+    "sales",
+    "customers",
+    "competitors",
+    "customer-email",
+    "approvals"
+  ],
+  "icon": "./assets/coco.png",
+  "documentationUrl": "https://cocoagent.co/connector",
+  "supportUrl": "https://cocoagent.co/contact",
+  "privacyPolicyUrl": "https://cocoagent.co/privacy",
+  "termsOfServiceUrl": "https://cocoagent.co/terms"
+}
