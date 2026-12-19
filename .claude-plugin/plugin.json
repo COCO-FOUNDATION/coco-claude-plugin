@@ -1,7 +1,7 @@
 {
   "name": "cocoagent",
   "displayName": "Coco Agent",
-  "version": "0.5.3",
+  "version": "0.5.4",
   "description": "Coco finds customers for small businesses and runs the work around them. Tell Claude what you sell, and Coco brings back companies and people who could buy, writes to them, and watches your sales and competitors. You choose what needs your OK first. Contact details come from public business sources, and people who ask not to be contacted are skipped from then on.",
   "author": {
     "name": "Coco Agent Foundation",

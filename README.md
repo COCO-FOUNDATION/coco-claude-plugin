@@ -17,7 +17,7 @@ Starting work uses your Coco credits and the services you connected in Coco. Cre
 
 ## People Coco finds and writes to
 
-**Where the details come from.** Coco reads public sources: companies' own websites, public posts and job ads, EU public tenders (TED), Hacker News, and public business records supplied by Context.dev. The business records give a person's name, job title, company and public profile, up to 10 at a time, with no email address or phone number. A work email is looked up one person at a time, on that person's own company website. Coco does not guess addresses.
+**Where the details come from.** Coco reads public sources: companies' own websites, public posts and job ads, EU public tenders (TED), Hacker News, and public business records from a data provider named in our [privacy notice](https://cocoagent.co/privacy). The business records give a person's name, job title, company and public profile, up to 10 at a time, with no email address or phone number. A work email is looked up one person at a time, on that person's own company website. Coco does not guess addresses.
 
 **Why we may hold them.** Coco and the company using it rely on legitimate interests (Article 6(1)(f) GDPR) to process business contact details, so that one business can write to another about its work. Coco doesn't look for private addresses or sensitive details about anyone.
 
