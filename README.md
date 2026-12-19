@@ -15,6 +15,16 @@ Sign in with your Coco account and choose one company you own or administer. Cla
 
 Starting work uses your Coco credits and the services you connected in Coco. Credits are a prepaid balance: the first month is free, plans after it cost $49 or $99 a month for 2,500 or 5,500 credits, and extra credits are bought by hand. When the credits run out, work stops; Coco never charges more on its own. What a tool returns becomes part of your Claude chat: for example a mission's reply, totals from a connected service, or the text of one team email thread you pick. Each result also links back to Coco.
 
+## People Coco finds and writes to
+
+**Where the details come from.** Coco reads public sources: companies' own websites, public posts and job ads, EU public tenders (TED), Hacker News, and public business records supplied by Context.dev. The business records give a person's name, job title, company and public profile, up to 10 at a time, with no email address or phone number. A work email is looked up one person at a time, on that person's own company website. Coco does not guess addresses.
+
+**Why we may hold them.** Coco and the company using it rely on legitimate interests (Article 6(1)(f) GDPR) to process business contact details, so that one business can write to another about its work. Coco doesn't look for private addresses or sensitive details about anyone.
+
+**How to say no.** Each first email tells the person they can reply "no" and won't hear again. When someone asks not to be contacted, Coco records it for good and skips them in all later outreach from that company. Email sequences carry an unsubscribe link, and people who unsubscribed are skipped.
+
+**How to be removed.** If Coco holds your details, write to lucabuch@cocoagent.co to have them deleted or to object to their use. You don't need a Coco account.
+
 ## Where your data goes
 
 - Every request goes to Coco at `cocoagent.co`. Sign-in goes through Coco's account service at `clerk.cocoagent.co`.
