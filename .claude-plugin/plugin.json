@@ -1,8 +1,8 @@
 {
   "name": "cocoagent",
   "displayName": "Coco Agent",
-  "version": "0.5.0",
-  "description": "Run your company's daily work from Claude. Coco finds customers, catches drops in sales and ads, watches competitors and answers customer email. You choose what needs your OK first.",
+  "version": "0.5.1",
+  "description": "Coco finds customers for small businesses and runs the work around them. Tell Claude what you sell, and Coco brings back companies and people who could buy, writes to them, and watches your sales and competitors. You choose what needs your OK first.",
   "author": {
     "name": "Coco Agent Foundation",
     "email": "lucabuch@cocoagent.co",
@@ -12,7 +12,9 @@
   "repository": "https://github.com/COCO-FOUNDATION/coco-claude-plugin",
   "license": "MIT",
   "keywords": [
-    "business",
+    "find-customers",
+    "leads",
+    "small-business",
     "sales",
     "customers",
     "competitors",

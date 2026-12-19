@@ -4,7 +4,8 @@
       "type": "http",
       "url": "https://cocoagent.co/v1/mcp",
       "oauth": {
-        "clientId": "LWWxz2PdHfyYcsAM"
+        "clientId": "LWWxz2PdHfyYcsAM",
+        "callbackPort": 3118
       }
     }
   }
